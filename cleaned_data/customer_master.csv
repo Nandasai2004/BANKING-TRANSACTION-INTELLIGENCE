@@ -1,0 +1,31 @@
+customer_id,customer_name,email,phone_number,city,state,registration_date
+CUST001,Customer 01,customer01@example.com,9786579303,Hyderabad,Telangana,2020-04-01
+CUST002,Customer 02,customer02@example.com,9126855092,Warangal,Telangana,2022-01-31
+CUST003,Customer 03,customer03@example.com,9362950628,Bengaluru,Karnataka,2021-07-03
+CUST004,Customer 04,customer04@example.com,9249827706,Mysuru,Karnataka,2020-02-24
+CUST005,Customer 05,customer05@example.com,9826600539,Chennai,Tamil Nadu,2025-02-11
+CUST006,Customer 06,customer06@example.com,9193349856,Coimbatore,Tamil Nadu,2023-09-25
+CUST007,Customer 07,customer07@example.com,9134126396,Mumbai,Maharashtra,2019-05-03
+CUST008,Customer 08,customer08@example.com,9200604502,Pune,Maharashtra,2021-06-14
+CUST009,Customer 09,customer09@example.com,9349817734,New Delhi,Delhi,2024-08-31
+CUST010,Customer 10,customer10@example.com,9746412689,Vijayawada,Andhra Pradesh,2019-04-19
+CUST011,Customer 11,customer11@example.com,9702632297,Hyderabad,Telangana,2021-03-25
+CUST012,Customer 12,customer12@example.com,9868820204,Warangal,Telangana,2025-02-10
+CUST013,Customer 13,customer13@example.com,9550455977,Bengaluru,Karnataka,2021-06-21
+CUST014,Customer 14,customer14@example.com,9582334538,Mysuru,Karnataka,2022-02-13
+CUST015,Customer 15,customer15@example.com,9969119330,Chennai,Tamil Nadu,2019-01-27
+CUST016,Customer 16,customer16@example.com,9914763202,Coimbatore,Tamil Nadu,2020-10-15
+CUST017,Customer 17,customer17@example.com,9849621470,Mumbai,Maharashtra,2023-09-28
+CUST018,Customer 18,customer18@example.com,9465341213,Pune,Maharashtra,2022-02-12
+CUST019,Customer 19,customer19@example.com,9266944844,New Delhi,Delhi,2021-05-31
+CUST020,Customer 20,customer20@example.com,9919795579,Vijayawada,Andhra Pradesh,2022-10-10
+CUST021,Customer 21,customer21@example.com,9209747451,Hyderabad,Telangana,2020-01-15
+CUST022,Customer 22,customer22@example.com,9507943839,Warangal,Telangana,2020-02-01
+CUST023,Customer 23,customer23@example.com,9485451171,Bengaluru,Karnataka,2022-11-09
+CUST024,Customer 24,customer24@example.com,9748245888,Mysuru,Karnataka,2021-12-19
+CUST025,Customer 25,customer25@example.com,9966647391,Chennai,Tamil Nadu,2019-06-27
+CUST026,Customer 26,customer26@example.com,9883543540,Coimbatore,Tamil Nadu,2024-02-25
+CUST027,Customer 27,customer27@example.com,9675770529,Mumbai,Maharashtra,2020-05-26
+CUST028,Customer 28,customer28@example.com,9506448196,Pune,Maharashtra,2019-11-19
+CUST029,Customer 29,customer29@example.com,9692749116,New Delhi,Delhi,2022-04-15
+CUST030,Customer 30,customer30@example.com,9990566476,Vijayawada,Andhra Pradesh,2023-01-21
