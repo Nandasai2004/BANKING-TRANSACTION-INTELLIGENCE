@@ -1,0 +1,101 @@
+Transaction ID,Account ID,Amount,Detection Rule,Risk Category,Reason
+TXN00001,ACC0020,₹ 450000.00,R01,High,"Transaction amount exceeds ₹1,00,000"
+TXN00002,ACC0003,₹ 3296.95,R02,Medium,Multiple transactions detected within 10 minutes
+TXN00003,ACC0003,₹ 23229.95,R02,Medium,Multiple transactions detected within 10 minutes
+TXN00004,ACC0003,₹ 11342.00,R02,Medium,Multiple transactions detected within 10 minutes
+TXN00005,ACC0003,₹ 5583.41,R02,Medium,Multiple transactions detected within 10 minutes
+TXN00006,ACC0003,₹ 12902.49,R02,Medium,Multiple transactions detected within 10 minutes
+TXN00007,ACC0003,₹ 19637.02,R02,Medium,Multiple transactions detected within 10 minutes
+TXN00008,ACC0005,₹ 10336.45,R02,Medium,Multiple transactions detected within 10 minutes
+TXN00009,ACC0005,₹ 4870.59,R02,Medium,Multiple transactions detected within 10 minutes
+TXN00010,ACC0005,₹ 11133.96,R02,Medium,Multiple transactions detected within 10 minutes
+TXN00011,ACC0005,₹ 4241.15,R02,Medium,Multiple transactions detected within 10 minutes
+TXN00002,ACC0003,₹ 3296.95,R04,High,Different transaction locations detected within 60 minutes
+TXN00003,ACC0003,₹ 23229.95,R04,High,Different transaction locations detected within 60 minutes
+TXN00005,ACC0003,₹ 5583.41,R04,High,Different transaction locations detected within 60 minutes
+TXN00006,ACC0003,₹ 12902.49,R04,High,Different transaction locations detected within 60 minutes
+TXN00007,ACC0003,₹ 19637.02,R04,High,Different transaction locations detected within 60 minutes
+TXN00004,ACC0003,₹ 11342.00,R04,High,Different transaction locations detected within 60 minutes
+TXN00008,ACC0005,₹ 10336.45,R04,High,Different transaction locations detected within 60 minutes
+TXN00009,ACC0005,₹ 4870.59,R04,High,Different transaction locations detected within 60 minutes
+TXN00010,ACC0005,₹ 11133.96,R04,High,Different transaction locations detected within 60 minutes
+TXN00011,ACC0005,₹ 4241.15,R04,High,Different transaction locations detected within 60 minutes
+TXN00061,ACC0016,₹ 17460.11,R04,High,Different transaction locations detected within 60 minutes
+TXN00161,ACC0016,₹ 3746.46,R04,High,Different transaction locations detected within 60 minutes
+TXN00008,ACC0005,₹ 10336.45,R05,High,Repeated failed transactions followed by success
+TXN00009,ACC0005,₹ 4870.59,R05,High,Repeated failed transactions followed by success
+TXN00010,ACC0005,₹ 11133.96,R05,High,Repeated failed transactions followed by success
+TXN00011,ACC0005,₹ 4241.15,R05,High,Repeated failed transactions followed by success
+TXN00149,ACC0022,₹ 9314.32,R05,High,Repeated failed transactions followed by success
+TXN00254,ACC0022,₹ 14237.75,R05,High,Repeated failed transactions followed by success
+TXN00029,ACC0022,₹ 20075.65,R05,High,Repeated failed transactions followed by success
+TXN00002,ACC0003,₹ 3296.95,R06,High,Transaction performed using an Blocked account
+TXN00003,ACC0003,₹ 23229.95,R06,High,Transaction performed using an Blocked account
+TXN00004,ACC0003,₹ 11342.00,R06,High,Transaction performed using an Blocked account
+TXN00005,ACC0003,₹ 5583.41,R06,High,Transaction performed using an Blocked account
+TXN00006,ACC0003,₹ 12902.49,R06,High,Transaction performed using an Blocked account
+TXN00007,ACC0003,₹ 19637.02,R06,High,Transaction performed using an Blocked account
+TXN00012,ACC0004,₹ 153.67,R06,High,Transaction performed using an Inactive account
+TXN00013,ACC0003,₹ 4828.46,R06,High,Transaction performed using an Blocked account
+TXN00024,ACC0003,₹ None,R06,High,Transaction performed using an Blocked account
+TXN00026,ACC0010,₹ 3273.39,R06,High,Transaction performed using an Inactive account
+TXN00030,ACC0003,₹ 5638.60,R06,High,Transaction performed using an Blocked account
+TXN00042,ACC0003,₹ 24600.01,R06,High,Transaction performed using an Blocked account
+TXN00043,ACC0025,₹ 10051.36,R06,High,Transaction performed using an Blocked account
+TXN00046,ACC0029,₹ 18617.02,R06,High,Transaction performed using an Blocked account
+TXN00049,ACC0010,₹ 1699.30,R06,High,Transaction performed using an Inactive account
+TXN00051,ACC0023,₹ 18861.53,R06,High,Transaction performed using an Inactive account
+TXN00057,ACC0003,₹ 23745.33,R06,High,Transaction performed using an Blocked account
+TXN00059,ACC0011,₹ 15220.46,R06,High,Transaction performed using an Inactive account
+TXN00062,ACC0023,₹ 10766.61,R06,High,Transaction performed using an Inactive account
+TXN00066,ACC0025,₹ 814.63,R06,High,Transaction performed using an Blocked account
+TXN00080,ACC0004,₹ 24006.71,R06,High,Transaction performed using an Inactive account
+TXN00084,ACC0010,₹ 20683.12,R06,High,Transaction performed using an Inactive account
+TXN00086,ACC0029,₹ 14991.11,R06,High,Transaction performed using an Blocked account
+TXN00090,ACC0011,₹ 10349.96,R06,High,Transaction performed using an Inactive account
+TXN00091,ACC0003,₹ 2292.69,R06,High,Transaction performed using an Blocked account
+TXN00101,ACC0025,₹ 23328.02,R06,High,Transaction performed using an Blocked account
+TXN00103,ACC0010,₹ 24124.13,R06,High,Transaction performed using an Inactive account
+TXN00104,ACC0029,₹ 13196.18,R06,High,Transaction performed using an Blocked account
+TXN00105,ACC0010,₹ 11790.32,R06,High,Transaction performed using an Inactive account
+TXN00111,ACC0025,₹ 17110.05,R06,High,Transaction performed using an Blocked account
+TXN00116,ACC0004,₹ 18654.79,R06,High,Transaction performed using an Inactive account
+TXN00118,ACC0029,₹ 14531.39,R06,High,Transaction performed using an Blocked account
+TXN00121,ACC0010,₹ 21517.50,R06,High,Transaction performed using an Inactive account
+TXN00123,ACC0025,₹ 23513.27,R06,High,Transaction performed using an Blocked account
+TXN00127,ACC0010,₹ 16407.56,R06,High,Transaction performed using an Inactive account
+TXN00129,ACC0023,₹ 10013.68,R06,High,Transaction performed using an Inactive account
+TXN00132,ACC0010,₹ 13551.36,R06,High,Transaction performed using an Inactive account
+TXN00133,ACC0023,₹ 14762.44,R06,High,Transaction performed using an Inactive account
+TXN00137,ACC0029,₹ 22491.74,R06,High,Transaction performed using an Blocked account
+TXN00148,ACC0010,₹ 24298.08,R06,High,Transaction performed using an Inactive account
+TXN00150,ACC0010,₹ 18885.45,R06,High,Transaction performed using an Inactive account
+TXN00166,ACC0003,₹ 22735.34,R06,High,Transaction performed using an Blocked account
+TXN00167,ACC0004,₹ 2677.20,R06,High,Transaction performed using an Inactive account
+TXN00170,ACC0025,₹ 6374.70,R06,High,Transaction performed using an Blocked account
+TXN00171,ACC0023,₹ 24195.64,R06,High,Transaction performed using an Inactive account
+TXN00176,ACC0010,₹ 4603.06,R06,High,Transaction performed using an Inactive account
+TXN00196,ACC0023,₹ 21658.38,R06,High,Transaction performed using an Inactive account
+TXN00200,ACC0029,₹ 17969.81,R06,High,Transaction performed using an Blocked account
+TXN00201,ACC0023,₹ 24953.95,R06,High,Transaction performed using an Inactive account
+TXN00203,ACC0029,₹ 3243.13,R06,High,Transaction performed using an Blocked account
+TXN00204,ACC0003,₹ 3920.61,R06,High,Transaction performed using an Blocked account
+TXN00208,ACC0029,₹ 20281.78,R06,High,Transaction performed using an Blocked account
+TXN00215,ACC0011,₹ 23374.97,R06,High,Transaction performed using an Inactive account
+TXN00224,ACC0010,₹ 1360.07,R06,High,Transaction performed using an Inactive account
+TXN00225,ACC0011,₹ 23350.41,R06,High,Transaction performed using an Inactive account
+TXN00232,ACC0010,₹ 15101.33,R06,High,Transaction performed using an Inactive account
+TXN00238,ACC0025,₹ 20559.37,R06,High,Transaction performed using an Blocked account
+TXN00241,ACC0025,₹ 23921.47,R06,High,Transaction performed using an Blocked account
+TXN00251,ACC0003,₹ 19720.22,R06,High,Transaction performed using an Blocked account
+TXN00258,ACC0011,₹ 17183.23,R06,High,Transaction performed using an Inactive account
+TXN00266,ACC0004,₹ 24654.82,R06,High,Transaction performed using an Inactive account
+TXN00268,ACC0025,₹ 2098.22,R06,High,Transaction performed using an Blocked account
+TXN00279,ACC0004,₹ 10375.67,R06,High,Transaction performed using an Inactive account
+TXN00007,ACC0003,₹ 19637.02,R07,High,Debit amount is more than twice the account's average debit
+TXN00094,ACC0019,₹ 22033.08,R07,High,Debit amount is more than twice the account's average debit
+TXN00120,ACC0017,₹ 24187.86,R07,High,Debit amount is more than twice the account's average debit
+TXN00121,ACC0010,₹ 21517.50,R07,High,Debit amount is more than twice the account's average debit
+TXN00138,ACC0021,₹ 24866.23,R07,High,Debit amount is more than twice the account's average debit
+TXN00226,ACC0030,₹ 21988.98,R07,High,Debit amount is more than twice the account's average debit
+TXN00266,ACC0004,₹ 24654.82,R07,High,Debit amount is more than twice the account's average debit
