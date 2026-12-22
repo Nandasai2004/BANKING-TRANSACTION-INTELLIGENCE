@@ -1,0 +1,281 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status
+TXN00001,ACC0020,2026-11-12,05:32:00,Credit,450000.0,UPI,Food Plaza,Chennai South,Success
+TXN00002,ACC0003,2026-12-05,10:00:00,Debit,3296.95,Card,City Utilities,Bengaluru Central,Success
+TXN00003,ACC0003,2026-12-05,10:00:25,Credit,23229.95,NEFT,ATM Cash,Delhi Connaught,Success
+TXN00004,ACC0003,2026-12-05,10:00:50,Credit,11342.0,ATM,FreshMart,Bengaluru Central,Success
+TXN00005,ACC0003,2026-12-05,10:01:15,Credit,5583.41,UPI,City Utilities,Delhi Connaught,Failed
+TXN00006,ACC0003,2026-12-05,10:01:40,Debit,12902.49,IMPS,City Utilities,Mumbai Fort,Success
+TXN00007,ACC0003,2026-12-05,10:02:05,Debit,19637.02,ATM,FreshMart,Hyderabad Main,Success
+TXN00008,ACC0005,2026-12-06,11:00:00,Credit,10336.45,UPI,FreshMart,Chennai South,Failed
+TXN00009,ACC0005,2026-12-06,11:01:00,Debit,4870.59,ATM,ATM Cash,Hyderabad Main,Failed
+TXN00010,ACC0005,2026-12-06,11:02:00,Credit,11133.96,UPI,Food Plaza,Mumbai Fort,Failed
+TXN00011,ACC0005,2026-12-06,11:03:00,Debit,4241.15,IMPS,City Utilities,Chennai South,Success
+TXN00012,ACC0004,2026-11-18,13:56:00,Debit,153.67,NEFT,ATM Cash,Bengaluru Central,Success
+TXN00013,ACC0003,2026-11-08,09:04:00,Credit,4828.46,UPI,Travel Desk,Delhi Connaught,Success
+TXN00014,ACC0021,2026-11-03,22:26:00,Debit,1348.54,Card,Travel Desk,Hyderabad Main,Success
+TXN00015,ACC0033,2026-11-04,23:30:00,Credit,21298.43,Card,FreshMart,Delhi Connaught,Failed
+TXN00016,ACC0026,2026-11-06,18:56:00,Credit,23545.74,Card,Travel Desk,Hyderabad Main,Success
+TXN00017,ACC0027,2026-12-01,06:01:00,Debit,14633.44,NEFT,City Utilities,Delhi Connaught,Success
+TXN00018,ACC0016,2026-11-13,10:07:00,Debit,9955.07,IMPS,Online Store,Hyderabad Main,Success
+TXN00019,ACC0007,2026-11-04,16:01:00,Debit,13487.1,ATM,Online Store,Bengaluru Central,Failed
+TXN00020,ACC0024,2026-11-14,07:16:00,Debit,4027.9,Card,Food Plaza,Mumbai Fort,Success
+TXN00020,ACC0020,2026-11-06,01:08:00,Credit,23479.36,NEFT,FreshMart,Delhi Connaught,Success
+TXN00022,,2026-11-13,17:28:00,Credit,7115.73,NEFT,City Utilities,Delhi Connaught,Success
+TXN00023,ACC0017,2026-11-24,08:02:00,Credit,-1250.0,UPI,Food Plaza,Chennai South,Success
+TXN00024,ACC0003,2026-11-01,11:52:00,Credit,,NEFT,City Utilities,Delhi Connaught,Success
+TXN00025,ACC0028,07/12/2026,20:39:00,Credit,340.78,ATM,Travel Desk,Chennai South,Success
+TXN00026,ACC0010,2026-11-20,9:5 AM,Debit,3273.39,NEFT,FreshMart,Bengaluru Central,Success
+TXN00027,ACC9999,2026-11-06,00:16:00,Debit,8906.6,Card,Food Plaza,Hyderabad Main,Failed
+TXN00028,ACC0016,2026-11-08,17:29:00,Credit,24407.53,IMPS,FreshMart,Hyderabad Main,Completed
+TXN00029,ACC0022,2026-11-20,01:42:00,Credit,20075.65,NEFT,City Utilities,Hyd Main Branch,Success
+TXN00030,ACC0003,2026-11-22,18:07:00,Debit,5638.6,NEFT,,Hyderabad Main,Success
+TXN00031,ACC0013,2026-11-19,11:13:00,Credit,8273.72,Mobile App,Online Store,Delhi Connaught,Success
+TXN00032,ACC0035,2026-11-16,09:42:00,Credit,23487.0,NEFT,City Utilities,Mumbai Fort,Pending
+TXN00033,ACC0017,2026-11-03,01:47:00,Debit,2799.22,NEFT,Food Plaza,Bengaluru Central,Success
+TXN00034,ACC0033,2026-11-06,14:18:00,Credit,9691.37,NEFT,FreshMart,Delhi Connaught,Success
+TXN00035,ACC0034,2026-11-25,20:07:00,Credit,17202.74,NEFT,ATM Cash,Mumbai Fort,Failed
+TXN00036,ACC0022,2026-11-29,16:39:00,Credit,7916.5,NEFT,Travel Desk,Bengaluru Central,Success
+TXN00037,ACC0021,2026-11-19,15:31:00,Credit,17460.49,ATM,ATM Cash,Delhi Connaught,Failed
+TXN00038,ACC0012,2026-11-29,08:18:00,Debit,14270.72,Card,FreshMart,Bengaluru Central,Success
+TXN00039,ACC0028,2026-11-27,17:29:00,Debit,15205.87,IMPS,ATM Cash,Chennai South,Success
+TXN00040,ACC0033,2026-11-22,20:50:00,Credit,19864.01,UPI,Online Store,Mumbai Fort,Success
+TXN00041,ACC0022,2026-11-05,14:00:00,Credit,20478.74,NEFT,City Utilities,Hyderabad Main,Success
+TXN00042,ACC0003,2026-11-12,11:26:00,Credit,24600.01,IMPS,ATM Cash,Delhi Connaught,Success
+TXN00043,ACC0025,2026-11-23,19:59:00,Credit,10051.36,UPI,FreshMart,Chennai South,Success
+TXN00044,ACC0034,2026-11-22,11:24:00,Credit,1350.44,UPI,ATM Cash,Hyderabad Main,Success
+TXN00045,ACC0034,2026-11-26,18:29:00,Debit,14926.76,Card,Food Plaza,Mumbai Fort,Success
+TXN00046,ACC0029,2026-11-08,13:50:00,Debit,18617.02,IMPS,Online Store,Hyderabad Main,Success
+TXN00047,ACC0018,2026-11-25,01:23:00,Credit,12166.47,NEFT,ATM Cash,Chennai South,Success
+TXN00048,ACC0016,2026-11-13,16:47:00,Credit,8462.6,ATM,City Utilities,Hyderabad Main,Success
+TXN00049,ACC0010,2026-11-11,01:41:00,Debit,1699.3,NEFT,Travel Desk,Chennai South,Success
+TXN00050,ACC0014,2026-11-20,10:54:00,Credit,9797.97,Card,ATM Cash,Chennai South,Success
+TXN00051,ACC0023,2026-11-14,22:09:00,Debit,18861.53,Card,Food Plaza,Delhi Connaught,Success
+TXN00052,ACC0015,2026-11-23,13:16:00,Debit,5563.6,IMPS,FreshMart,Chennai South,Success
+TXN00053,ACC0026,2026-11-08,20:16:00,Credit,21028.59,Card,Travel Desk,Hyderabad Main,Failed
+TXN00054,ACC0002,2026-11-05,03:41:00,Credit,16104.47,IMPS,City Utilities,Bengaluru Central,Success
+TXN00055,ACC0021,2026-11-10,23:11:00,Debit,11422.01,IMPS,Online Store,Chennai South,Success
+TXN00056,ACC0006,2026-11-22,17:42:00,Credit,582.64,NEFT,City Utilities,Delhi Connaught,Success
+TXN00057,ACC0003,2026-11-02,17:53:00,Credit,23745.33,UPI,Travel Desk,Hyderabad Main,Success
+TXN00058,ACC0031,2026-11-06,12:56:00,Credit,14142.84,IMPS,Food Plaza,Bengaluru Central,Success
+TXN00059,ACC0011,2026-11-28,21:47:00,Credit,15220.46,ATM,Online Store,Hyderabad Main,Success
+TXN00060,ACC0020,2026-11-27,12:55:00,Debit,16965.95,IMPS,Food Plaza,Hyderabad Main,Success
+TXN00061,ACC0016,2026-11-05,23:18:00,Debit,17460.11,Card,FreshMart,Mumbai Fort,Success
+TXN00062,ACC0023,2026-11-25,13:53:00,Debit,10766.61,UPI,Travel Desk,Delhi Connaught,Success
+TXN00063,ACC0027,2026-11-23,15:25:00,Debit,2727.92,IMPS,Food Plaza,Hyderabad Main,Success
+TXN00064,ACC0034,2026-11-30,22:28:00,Debit,6825.05,IMPS,ATM Cash,Delhi Connaught,Success
+TXN00065,ACC0021,2026-11-12,12:08:00,Credit,20785.2,NEFT,ATM Cash,Hyderabad Main,Success
+TXN00066,ACC0025,2026-11-16,15:26:00,Debit,814.63,ATM,ATM Cash,Hyderabad Main,Success
+TXN00067,ACC0017,2026-11-16,19:44:00,Debit,7063.5,Card,FreshMart,Mumbai Fort,Failed
+TXN00068,ACC0006,2026-11-12,07:37:00,Debit,18029.86,Card,City Utilities,Delhi Connaught,Success
+TXN00069,ACC0032,2026-11-21,17:31:00,Credit,19844.03,NEFT,City Utilities,Chennai South,Success
+TXN00070,ACC0020,2026-11-27,19:12:00,Debit,9288.61,IMPS,Food Plaza,Mumbai Fort,Success
+TXN00071,ACC0030,2026-11-13,15:54:00,Credit,7734.91,UPI,Food Plaza,Hyderabad Main,Success
+TXN00072,ACC0035,2026-11-09,18:13:00,Debit,4869.37,NEFT,Food Plaza,Mumbai Fort,Pending
+TXN00073,ACC0034,2026-11-28,11:51:00,Credit,7146.67,ATM,Online Store,Hyderabad Main,Success
+TXN00074,ACC0020,2026-11-01,23:27:00,Credit,17729.66,NEFT,FreshMart,Delhi Connaught,Success
+TXN00075,ACC0009,2026-11-30,08:43:00,Debit,21724.68,UPI,FreshMart,Mumbai Fort,Success
+TXN00076,ACC0031,2026-11-21,09:06:00,Credit,8583.58,NEFT,ATM Cash,Hyderabad Main,Success
+TXN00077,ACC0026,2026-11-23,17:07:00,Credit,1944.65,ATM,City Utilities,Mumbai Fort,Failed
+TXN00078,ACC0006,2026-11-12,15:05:00,Debit,3049.44,Card,Travel Desk,Mumbai Fort,Success
+TXN00079,ACC0034,2026-11-18,15:28:00,Debit,11317.81,NEFT,Travel Desk,Chennai South,Success
+TXN00080,ACC0004,2026-11-29,01:52:00,Credit,24006.71,ATM,Food Plaza,Hyderabad Main,Success
+TXN00081,ACC0006,2026-11-08,11:32:00,Credit,6072.64,ATM,FreshMart,Chennai South,Success
+TXN00082,ACC0031,2026-11-14,14:07:00,Debit,912.73,NEFT,Food Plaza,Chennai South,Success
+TXN00083,ACC0015,2026-11-13,08:57:00,Credit,19716.92,IMPS,FreshMart,Mumbai Fort,Success
+TXN00084,ACC0010,2026-11-13,10:08:00,Credit,20683.12,UPI,City Utilities,Bengaluru Central,Success
+TXN00085,ACC0019,2026-11-21,07:40:00,Debit,3196.41,IMPS,Online Store,Mumbai Fort,Success
+TXN00086,ACC0029,2026-11-04,23:51:00,Debit,14991.11,NEFT,Travel Desk,Bengaluru Central,Success
+TXN00087,ACC0015,2026-11-27,12:16:00,Credit,14719.36,NEFT,Travel Desk,Delhi Connaught,Success
+TXN00088,ACC0012,2026-11-22,17:54:00,Debit,13022.2,NEFT,City Utilities,Mumbai Fort,Success
+TXN00089,ACC0032,2026-11-05,11:39:00,Debit,11803.26,NEFT,Online Store,Delhi Connaught,Success
+TXN00090,ACC0011,2026-11-16,08:14:00,Debit,10349.96,NEFT,Food Plaza,Chennai South,Success
+TXN00091,ACC0003,2026-11-22,00:47:00,Debit,2292.69,NEFT,FreshMart,Chennai South,Failed
+TXN00092,ACC0001,2026-12-01,06:20:00,Debit,21747.25,IMPS,FreshMart,Hyderabad Main,Success
+TXN00093,ACC0032,2026-11-29,19:06:00,Credit,11106.82,ATM,Online Store,Mumbai Fort,Success
+TXN00094,ACC0019,2026-11-21,06:32:00,Debit,22033.08,UPI,FreshMart,Delhi Connaught,Success
+TXN00095,ACC0016,2026-11-08,12:59:00,Credit,7837.68,Card,ATM Cash,Hyderabad Main,Success
+TXN00096,ACC0008,2026-11-22,08:01:00,Credit,23681.81,IMPS,Food Plaza,Bengaluru Central,Success
+TXN00097,ACC0018,2026-11-20,05:49:00,Debit,20884.63,ATM,ATM Cash,Mumbai Fort,Success
+TXN00098,ACC0013,2026-11-28,14:40:00,Credit,12755.2,UPI,Online Store,Chennai South,Success
+TXN00099,ACC0033,2026-11-13,11:49:00,Debit,20531.68,NEFT,Travel Desk,Mumbai Fort,Pending
+TXN00100,ACC0032,2026-11-08,02:18:00,Debit,11219.03,NEFT,Online Store,Mumbai Fort,Success
+TXN00101,ACC0025,2026-11-22,01:21:00,Credit,23328.02,ATM,Travel Desk,Chennai South,Success
+TXN00102,ACC0027,2026-11-03,07:40:00,Debit,8022.59,IMPS,ATM Cash,Delhi Connaught,Success
+TXN00103,ACC0010,2026-11-23,21:01:00,Credit,24124.13,Card,Travel Desk,Bengaluru Central,Failed
+TXN00104,ACC0029,2026-11-05,20:54:00,Debit,13196.18,UPI,Food Plaza,Hyderabad Main,Success
+TXN00105,ACC0010,2026-11-04,17:43:00,Debit,11790.32,NEFT,Travel Desk,Delhi Connaught,Success
+TXN00106,ACC0006,2026-11-16,06:52:00,Debit,21323.3,NEFT,Food Plaza,Delhi Connaught,Failed
+TXN00107,ACC0032,2026-11-25,22:56:00,Credit,993.89,ATM,Food Plaza,Delhi Connaught,Failed
+TXN00108,ACC0015,2026-11-05,10:43:00,Credit,10905.89,UPI,ATM Cash,Hyderabad Main,Success
+TXN00109,ACC0002,2026-11-03,10:14:00,Credit,8176.93,NEFT,Online Store,Bengaluru Central,Success
+TXN00110,ACC0016,2026-11-25,12:10:00,Credit,10360.09,ATM,City Utilities,Hyderabad Main,Success
+TXN00111,ACC0025,2026-11-29,12:53:00,Debit,17110.05,Card,City Utilities,Hyderabad Main,Success
+TXN00112,ACC0017,2026-11-22,05:58:00,Credit,6457.64,IMPS,Online Store,Delhi Connaught,Success
+TXN00113,ACC0005,2026-11-21,10:29:00,Debit,23636.37,IMPS,Food Plaza,Bengaluru Central,Success
+TXN00114,ACC0020,2026-11-10,09:35:00,Debit,24984.4,UPI,City Utilities,Chennai South,Success
+TXN00115,ACC0019,2026-11-14,18:28:00,Debit,646.3,NEFT,FreshMart,Mumbai Fort,Failed
+TXN00116,ACC0004,2026-11-28,22:21:00,Debit,18654.79,ATM,Travel Desk,Bengaluru Central,Success
+TXN00117,ACC0013,2026-11-29,14:10:00,Credit,6340.61,UPI,Food Plaza,Delhi Connaught,Success
+TXN00118,ACC0029,2026-11-02,20:26:00,Credit,14531.39,UPI,Online Store,Bengaluru Central,Success
+TXN00119,ACC0012,2026-11-10,11:19:00,Debit,3390.78,Card,Travel Desk,Bengaluru Central,Success
+TXN00120,ACC0017,2026-11-23,06:18:00,Debit,24187.86,NEFT,FreshMart,Chennai South,Pending
+TXN00121,ACC0010,2026-11-11,14:25:00,Debit,21517.5,Card,Online Store,Delhi Connaught,Success
+TXN00122,ACC0001,2026-11-13,08:51:00,Debit,13460.65,NEFT,Food Plaza,Delhi Connaught,Success
+TXN00123,ACC0025,2026-11-30,09:27:00,Credit,23513.27,ATM,ATM Cash,Delhi Connaught,Success
+TXN00124,ACC0021,2026-11-29,02:22:00,Credit,5612.04,IMPS,Food Plaza,Bengaluru Central,Success
+TXN00125,ACC0008,2026-11-07,16:40:00,Credit,1229.14,NEFT,ATM Cash,Chennai South,Success
+TXN00126,ACC0035,2026-11-07,12:10:00,Debit,9777.28,Card,ATM Cash,Mumbai Fort,Success
+TXN00127,ACC0010,2026-11-20,05:09:00,Debit,16407.56,Card,ATM Cash,Bengaluru Central,Success
+TXN00128,ACC0024,2026-11-11,05:18:00,Credit,11140.24,NEFT,FreshMart,Delhi Connaught,Success
+TXN00129,ACC0023,2026-11-04,02:08:00,Credit,10013.68,UPI,ATM Cash,Chennai South,Success
+TXN00130,ACC0002,2026-11-03,15:14:00,Credit,19691.19,ATM,Travel Desk,Hyderabad Main,Success
+TXN00131,ACC0014,2026-11-28,00:29:00,Credit,5477.19,NEFT,City Utilities,Mumbai Fort,Success
+TXN00132,ACC0010,2026-11-07,05:59:00,Credit,13551.36,UPI,Food Plaza,Delhi Connaught,Success
+TXN00133,ACC0023,2026-11-12,03:53:00,Credit,14762.44,ATM,Online Store,Chennai South,Success
+TXN00134,ACC0027,2026-11-25,06:37:00,Credit,2929.87,IMPS,ATM Cash,Bengaluru Central,Success
+TXN00135,ACC0007,2026-11-21,21:42:00,Credit,12645.58,Card,Online Store,Chennai South,Success
+TXN00136,ACC0002,2026-11-04,02:26:00,Debit,24964.81,IMPS,Food Plaza,Bengaluru Central,Success
+TXN00137,ACC0029,2026-11-04,16:16:00,Debit,22491.74,Card,City Utilities,Mumbai Fort,Success
+TXN00138,ACC0021,2026-11-18,16:02:00,Debit,24866.23,IMPS,Travel Desk,Mumbai Fort,Success
+TXN00139,ACC0008,2026-12-01,03:07:00,Credit,16307.82,IMPS,ATM Cash,Hyderabad Main,Success
+TXN00140,ACC0030,2026-11-19,11:31:00,Credit,10458.14,NEFT,ATM Cash,Bengaluru Central,Success
+TXN00141,ACC0024,2026-11-08,06:43:00,Debit,17201.84,UPI,FreshMart,Mumbai Fort,Success
+TXN00142,ACC0007,2026-11-18,07:01:00,Credit,20313.06,Card,Travel Desk,Mumbai Fort,Success
+TXN00143,ACC0008,2026-11-20,00:42:00,Debit,8904.59,UPI,Online Store,Mumbai Fort,Success
+TXN00144,ACC0007,2026-11-27,15:14:00,Credit,12734.57,IMPS,City Utilities,Bengaluru Central,Success
+TXN00145,ACC0024,2026-11-06,13:29:00,Credit,19088.88,IMPS,Travel Desk,Mumbai Fort,Success
+TXN00146,ACC0002,2026-11-29,01:11:00,Debit,23234.2,UPI,City Utilities,Bengaluru Central,Success
+TXN00147,ACC0020,2026-11-16,19:10:00,Credit,8840.48,ATM,Travel Desk,Delhi Connaught,Success
+TXN00148,ACC0010,2026-11-30,03:35:00,Credit,24298.08,Card,City Utilities,Chennai South,Success
+TXN00149,ACC0022,2026-11-08,11:55:00,Debit,9314.32,Card,Travel Desk,Bengaluru Central,Failed
+TXN00150,ACC0010,2026-11-08,11:56:00,Credit,18885.45,UPI,Online Store,Chennai South,Success
+TXN00151,ACC0032,2026-11-28,23:05:00,Debit,11106.9,ATM,Travel Desk,Bengaluru Central,Success
+TXN00152,ACC0008,2026-11-14,05:22:00,Debit,16987.63,Card,Food Plaza,Bengaluru Central,Success
+TXN00153,ACC0026,2026-11-28,14:37:00,Credit,1464.07,NEFT,City Utilities,Hyderabad Main,Success
+TXN00154,ACC0019,2026-11-16,06:23:00,Debit,3087.61,IMPS,City Utilities,Hyderabad Main,Success
+TXN00155,ACC0015,2026-11-24,02:25:00,Debit,14012.22,UPI,ATM Cash,Delhi Connaught,Success
+TXN00156,ACC0002,2026-11-22,06:10:00,Debit,23036.94,Card,ATM Cash,Mumbai Fort,Success
+TXN00157,ACC0027,2026-11-14,12:13:00,Credit,2967.82,NEFT,City Utilities,Mumbai Fort,Success
+TXN00158,ACC0024,2026-11-05,08:15:00,Credit,10974.12,ATM,ATM Cash,Mumbai Fort,Success
+TXN00159,ACC0006,2026-11-19,08:16:00,Debit,21776.06,ATM,Online Store,Hyderabad Main,Success
+TXN00160,ACC0008,2026-11-25,11:33:00,Debit,12797.81,NEFT,Food Plaza,Delhi Connaught,Success
+TXN00161,ACC0016,2026-11-06,00:17:00,Credit,3746.46,ATM,Travel Desk,Hyderabad Main,Success
+TXN00162,ACC0005,2026-11-09,09:29:00,Debit,23787.17,IMPS,Travel Desk,Mumbai Fort,Success
+TXN00163,ACC0021,2026-11-29,21:05:00,Debit,7971.86,UPI,ATM Cash,Chennai South,Success
+TXN00164,ACC0018,2026-11-28,05:59:00,Credit,1498.69,NEFT,ATM Cash,Chennai South,Success
+TXN00165,ACC0024,2026-11-14,09:33:00,Credit,2010.6,Card,Travel Desk,Mumbai Fort,Success
+TXN00166,ACC0003,2026-11-21,19:13:00,Credit,22735.34,NEFT,Travel Desk,Chennai South,Success
+TXN00167,ACC0004,2026-11-21,20:05:00,Debit,2677.2,UPI,Travel Desk,Delhi Connaught,Success
+TXN00168,ACC0016,2026-11-21,06:08:00,Credit,24775.55,NEFT,Online Store,Bengaluru Central,Success
+TXN00169,ACC0022,2026-11-28,13:03:00,Debit,1403.9,UPI,Online Store,Bengaluru Central,Success
+TXN00170,ACC0025,2026-11-14,06:21:00,Credit,6374.7,NEFT,FreshMart,Mumbai Fort,Success
+TXN00171,ACC0023,2026-11-15,10:51:00,Debit,24195.64,ATM,Travel Desk,Delhi Connaught,Failed
+TXN00172,ACC0020,2026-11-26,18:29:00,Debit,9479.31,ATM,Food Plaza,Delhi Connaught,Success
+TXN00173,ACC0034,2026-11-05,14:04:00,Debit,16186.02,Card,Online Store,Mumbai Fort,Success
+TXN00174,ACC0012,2026-11-11,01:57:00,Debit,8609.14,ATM,City Utilities,Hyderabad Main,Success
+TXN00175,ACC0019,2026-11-05,22:28:00,Credit,12741.47,NEFT,Travel Desk,Hyderabad Main,Success
+TXN00176,ACC0010,2026-11-08,17:13:00,Credit,4603.06,IMPS,FreshMart,Chennai South,Success
+TXN00177,ACC0016,2026-11-21,13:11:00,Debit,15303.83,ATM,Travel Desk,Hyderabad Main,Success
+TXN00178,ACC0031,2026-11-10,03:55:00,Debit,9259.24,IMPS,Online Store,Chennai South,Success
+TXN00179,ACC0027,2026-11-08,17:00:00,Credit,20440.59,NEFT,FreshMart,Delhi Connaught,Success
+TXN00180,ACC0024,2026-11-26,13:42:00,Credit,23363.91,NEFT,FreshMart,Hyderabad Main,Success
+TXN00181,ACC0033,2026-11-08,00:56:00,Credit,20793.06,ATM,ATM Cash,Bengaluru Central,Failed
+TXN00182,ACC0027,2026-11-03,18:10:00,Debit,9971.7,ATM,ATM Cash,Bengaluru Central,Success
+TXN00183,ACC0002,2026-11-15,20:05:00,Debit,23277.57,ATM,City Utilities,Bengaluru Central,Success
+TXN00184,ACC0031,2026-11-07,15:35:00,Debit,18995.14,IMPS,Travel Desk,Hyderabad Main,Failed
+TXN00185,ACC0002,2026-11-12,23:32:00,Credit,5469.8,Card,Food Plaza,Mumbai Fort,Success
+TXN00186,ACC0008,2026-11-14,10:41:00,Credit,6017.24,UPI,City Utilities,Chennai South,Success
+TXN00187,ACC0030,2026-11-04,04:36:00,Debit,2860.36,Card,Travel Desk,Delhi Connaught,Success
+TXN00188,ACC0016,2026-11-07,20:49:00,Credit,7352.67,Card,Online Store,Hyderabad Main,Success
+TXN00189,ACC0012,2026-11-05,05:30:00,Debit,13134.77,UPI,Travel Desk,Mumbai Fort,Success
+TXN00190,ACC0033,2026-11-26,13:16:00,Debit,606.32,UPI,Food Plaza,Chennai South,Pending
+TXN00191,ACC0017,2026-11-02,01:44:00,Credit,8991.64,NEFT,City Utilities,Delhi Connaught,Success
+TXN00192,ACC0007,2026-11-27,19:35:00,Debit,18406.16,ATM,FreshMart,Bengaluru Central,Success
+TXN00193,ACC0012,2026-11-22,11:29:00,Debit,24522.4,ATM,City Utilities,Bengaluru Central,Success
+TXN00194,ACC0030,2026-11-03,00:23:00,Credit,7406.72,ATM,FreshMart,Bengaluru Central,Failed
+TXN00195,ACC0033,2026-11-19,10:58:00,Debit,24729.16,NEFT,FreshMart,Delhi Connaught,Success
+TXN00196,ACC0023,2026-11-03,12:12:00,Debit,21658.38,NEFT,FreshMart,Bengaluru Central,Success
+TXN00197,ACC0026,2026-11-21,08:18:00,Debit,22376.47,NEFT,City Utilities,Chennai South,Success
+TXN00198,ACC0024,2026-11-24,23:11:00,Credit,6741.35,IMPS,FreshMart,Chennai South,Success
+TXN00199,ACC0012,2026-11-26,03:48:00,Credit,7414.78,UPI,Online Store,Delhi Connaught,Success
+TXN00200,ACC0029,2026-11-28,18:13:00,Credit,17969.81,IMPS,Online Store,Chennai South,Success
+TXN00201,ACC0023,2026-11-29,07:34:00,Debit,24953.95,UPI,FreshMart,Delhi Connaught,Success
+TXN00202,ACC0024,2026-11-24,16:25:00,Credit,20047.29,UPI,City Utilities,Mumbai Fort,Success
+TXN00203,ACC0029,2026-11-02,22:00:00,Credit,3243.13,NEFT,Online Store,Chennai South,Failed
+TXN00204,ACC0003,2026-11-28,20:55:00,Debit,3920.61,NEFT,Online Store,Chennai South,Success
+TXN00205,ACC0009,2026-11-25,10:18:00,Debit,9237.05,NEFT,City Utilities,Mumbai Fort,Success
+TXN00206,ACC0012,2026-11-24,01:05:00,Credit,12991.86,NEFT,Online Store,Delhi Connaught,Success
+TXN00207,ACC0019,2026-11-23,16:31:00,Credit,5084.44,UPI,ATM Cash,Hyderabad Main,Failed
+TXN00208,ACC0029,2026-11-05,07:53:00,Debit,20281.78,NEFT,Food Plaza,Mumbai Fort,Success
+TXN00209,ACC0019,2026-11-14,23:37:00,Credit,21298.92,NEFT,Travel Desk,Hyderabad Main,Success
+TXN00210,ACC0013,2026-11-07,15:41:00,Debit,5994.73,UPI,Online Store,Mumbai Fort,Success
+TXN00211,ACC0030,2026-11-26,10:32:00,Credit,3331.3,UPI,Online Store,Chennai South,Pending
+TXN00212,ACC0031,2026-11-25,06:11:00,Debit,10328.8,Card,FreshMart,Hyderabad Main,Pending
+TXN00213,ACC0005,2026-11-21,19:29:00,Debit,11699.25,ATM,Travel Desk,Delhi Connaught,Success
+TXN00214,ACC0009,2026-11-21,00:32:00,Credit,12621.31,UPI,Travel Desk,Hyderabad Main,Success
+TXN00215,ACC0011,2026-11-16,00:25:00,Credit,23374.97,NEFT,Travel Desk,Bengaluru Central,Success
+TXN00216,ACC0017,2026-11-10,06:24:00,Debit,15912.92,ATM,Food Plaza,Bengaluru Central,Success
+TXN00217,ACC0006,2026-11-24,04:56:00,Credit,16060.59,ATM,Food Plaza,Mumbai Fort,Success
+TXN00218,ACC0022,2026-11-26,23:37:00,Credit,1125.74,UPI,FreshMart,Delhi Connaught,Success
+TXN00219,ACC0017,2026-11-30,23:12:00,Debit,5349.13,Card,Food Plaza,Bengaluru Central,Success
+TXN00220,ACC0035,2026-11-14,12:23:00,Debit,16083.49,IMPS,City Utilities,Delhi Connaught,Success
+TXN00221,ACC0030,2026-11-04,15:42:00,Credit,17246.48,IMPS,ATM Cash,Chennai South,Success
+TXN00222,ACC0022,2026-11-28,22:38:00,Debit,3677.35,NEFT,ATM Cash,Hyderabad Main,Success
+TXN00223,ACC0033,2026-11-26,21:28:00,Credit,2743.98,IMPS,FreshMart,Bengaluru Central,Success
+TXN00224,ACC0010,2026-11-05,17:44:00,Debit,1360.07,Card,ATM Cash,Hyderabad Main,Pending
+TXN00225,ACC0011,2026-11-16,05:38:00,Debit,23350.41,ATM,City Utilities,Chennai South,Pending
+TXN00226,ACC0030,2026-11-24,00:46:00,Debit,21988.98,UPI,FreshMart,Chennai South,Success
+TXN00227,ACC0016,2026-11-11,02:59:00,Credit,14625.27,UPI,Online Store,Chennai South,Success
+TXN00228,ACC0031,2026-11-14,08:06:00,Credit,13463.6,IMPS,City Utilities,Bengaluru Central,Success
+TXN00229,ACC0026,2026-11-17,23:42:00,Credit,1226.54,Card,Travel Desk,Hyderabad Main,Success
+TXN00230,ACC0019,2026-11-04,16:18:00,Debit,9720.09,Card,Online Store,Mumbai Fort,Success
+TXN00231,ACC0008,2026-11-07,04:32:00,Debit,24379.56,NEFT,Online Store,Mumbai Fort,Failed
+TXN00232,ACC0010,2026-11-10,09:25:00,Debit,15101.33,Card,FreshMart,Delhi Connaught,Success
+TXN00233,ACC0022,2026-11-22,21:27:00,Credit,13031.38,Card,Travel Desk,Hyderabad Main,Success
+TXN00234,ACC0021,2026-11-08,17:29:00,Debit,9884.57,Card,Online Store,Mumbai Fort,Success
+TXN00235,ACC0035,2026-11-23,15:02:00,Debit,17747.62,IMPS,FreshMart,Bengaluru Central,Success
+TXN00236,ACC0008,2026-11-20,06:58:00,Credit,14634.18,Card,ATM Cash,Bengaluru Central,Pending
+TXN00237,ACC0015,2026-11-03,16:05:00,Credit,14629.73,Card,Food Plaza,Delhi Connaught,Success
+TXN00238,ACC0025,2026-11-08,01:24:00,Credit,20559.37,UPI,Travel Desk,Delhi Connaught,Success
+TXN00239,ACC0002,2026-11-21,09:43:00,Credit,7910.94,IMPS,Food Plaza,Hyderabad Main,Success
+TXN00240,ACC0031,2026-11-04,04:01:00,Credit,17673.8,Card,Online Store,Delhi Connaught,Success
+TXN00241,ACC0025,2026-11-15,14:42:00,Debit,23921.47,Card,Online Store,Mumbai Fort,Success
+TXN00242,ACC0017,2026-11-29,02:21:00,Credit,12156.08,NEFT,Travel Desk,Bengaluru Central,Success
+TXN00243,ACC0020,2026-11-14,11:40:00,Debit,17652.03,NEFT,ATM Cash,Bengaluru Central,Success
+TXN00244,ACC0018,2026-11-14,10:20:00,Debit,3134.67,IMPS,Online Store,Hyderabad Main,Success
+TXN00245,ACC0019,2026-11-04,22:19:00,Debit,8724.45,NEFT,Food Plaza,Chennai South,Success
+TXN00246,ACC0035,2026-11-13,16:08:00,Debit,23332.3,ATM,FreshMart,Mumbai Fort,Success
+TXN00247,ACC0016,2026-11-12,08:49:00,Credit,1364.06,ATM,FreshMart,Hyderabad Main,Success
+TXN00248,ACC0031,2026-11-05,21:49:00,Credit,17061.68,UPI,Travel Desk,Hyderabad Main,Success
+TXN00249,ACC0031,2026-11-23,01:30:00,Debit,16298.41,NEFT,Online Store,Delhi Connaught,Success
+TXN00250,ACC0006,2026-12-01,00:29:00,Credit,14395.92,ATM,ATM Cash,Hyderabad Main,Failed
+TXN00251,ACC0003,2026-11-19,09:37:00,Credit,19720.22,NEFT,FreshMart,Chennai South,Success
+TXN00252,ACC0007,2026-11-16,13:57:00,Debit,7185.59,ATM,Travel Desk,Chennai South,Success
+TXN00253,ACC0008,2026-11-16,09:11:00,Debit,4146.11,NEFT,Food Plaza,Hyderabad Main,Success
+TXN00254,ACC0022,2026-11-14,18:14:00,Credit,14237.75,ATM,Travel Desk,Delhi Connaught,Failed
+TXN00255,ACC0028,2026-11-24,18:49:00,Debit,8265.37,UPI,City Utilities,Hyderabad Main,Success
+TXN00256,ACC0016,2026-11-01,15:27:00,Credit,6593.55,IMPS,Online Store,Bengaluru Central,Success
+TXN00257,ACC0001,2026-11-13,05:41:00,Credit,16376.72,UPI,Food Plaza,Hyderabad Main,Success
+TXN00258,ACC0011,2026-11-19,18:49:00,Debit,17183.23,UPI,Food Plaza,Bengaluru Central,Success
+TXN00259,ACC0015,2026-11-11,07:20:00,Debit,23938.28,ATM,ATM Cash,Delhi Connaught,Pending
+TXN00260,ACC0024,2026-11-20,06:12:00,Debit,17578.32,Card,Food Plaza,Hyderabad Main,Success
+TXN00261,ACC0006,2026-11-25,05:59:00,Debit,11224.02,UPI,Travel Desk,Hyderabad Main,Success
+TXN00262,ACC0033,2026-11-10,12:48:00,Credit,14360.27,ATM,Online Store,Mumbai Fort,Success
+TXN00263,ACC0014,2026-11-27,20:57:00,Debit,12271.82,UPI,ATM Cash,Hyderabad Main,Success
+TXN00264,ACC0030,2026-11-26,23:56:00,Debit,1537.65,NEFT,Food Plaza,Delhi Connaught,Success
+TXN00265,ACC0001,2026-11-11,06:00:00,Credit,14499.95,IMPS,Online Store,Delhi Connaught,Success
+TXN00266,ACC0004,2026-11-04,11:23:00,Debit,24654.82,UPI,Online Store,Chennai South,Success
+TXN00267,ACC0009,2026-11-30,12:42:00,Debit,24460.5,NEFT,ATM Cash,Chennai South,Failed
+TXN00268,ACC0025,2026-11-18,10:18:00,Credit,2098.22,NEFT,FreshMart,Hyderabad Main,Pending
+TXN00269,ACC0026,2026-11-25,09:38:00,Credit,3270.94,UPI,FreshMart,Bengaluru Central,Success
+TXN00270,ACC0035,2026-11-20,15:15:00,Credit,13345.15,ATM,ATM Cash,Bengaluru Central,Success
+TXN00271,ACC0013,2026-11-06,11:15:00,Debit,902.21,Card,FreshMart,Hyderabad Main,Success
+TXN00272,ACC0007,2026-11-28,08:44:00,Credit,936.05,ATM,Food Plaza,Bengaluru Central,Success
+TXN00273,ACC0015,2026-11-25,21:33:00,Credit,5510.0,ATM,Travel Desk,Bengaluru Central,Success
+TXN00274,ACC0021,2026-11-27,14:45:00,Debit,14988.15,ATM,Online Store,Hyderabad Main,Pending
+TXN00275,ACC0034,2026-11-11,09:26:00,Debit,10397.65,UPI,Travel Desk,Mumbai Fort,Failed
+TXN00276,ACC0012,2026-11-29,19:45:00,Debit,17000.88,UPI,Online Store,Delhi Connaught,Success
+TXN00277,ACC0034,2026-11-15,20:08:00,Debit,17438.08,ATM,Online Store,Chennai South,Success
+TXN00278,ACC0035,2026-11-22,21:12:00,Credit,6100.11,NEFT,Food Plaza,Hyderabad Main,Success
+TXN00279,ACC0004,2026-11-26,22:16:00,Debit,10375.67,Card,Travel Desk,Hyderabad Main,Success
+TXN00280,ACC0017,2026-11-10,14:05:00,Credit,8323.55,IMPS,Online Store,Bengaluru Central,Success
